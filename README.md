@@ -1,2 +1,2 @@
 # resources
-仓库资源
+NeosjJS 仓库资源文件集合
